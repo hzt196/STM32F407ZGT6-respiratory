@@ -1,0 +1,89 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.36.0.0
+Copyright (C) 2021 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: he ziteng, bupt, LIC=LSNXV-PMBJ3-454T5-GXIZG-F98MS-S8GYC
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.36.0.0
+Toolchain Path:  E:\keil\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.36.0.0
+Dialog DLL:      DCM.DLL V1.17.3.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.9.0
+Dialog DLL:      TCM.DLL V1.53.0.0
+ 
+<h2>Project:</h2>
+E:\spi1+»»Òý½ÅµÄspi2+ad\STM32F407ZGT6finaly(2)\Projects\MDK-ARM\atk_f407.uvprojx
+Project File Date:  04/23/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'E:\keil\ARM\ARMCC\Bin'
+Build target 'lwIP'
+Note: source file '..\..\Middlewares\LWIP\src\core\sys.c' - object file renamed from '..\..\Output\sys.o' to '..\..\Output\sys_1.o'.
+Note: source file '..\..\Middlewares\LWIP\src\netif\ethernet.c' - object file renamed from '..\..\Output\ethernet.o' to '..\..\Output\ethernet_1.o'.
+compiling main.c...
+..\..\User\main.h(60): warning:  #65-D: expected a ";"
+  } conf_t;
+..\..\User\main.c(114): warning:  #223-D: function "MX_GPIO_Init" declared implicitly
+      MX_GPIO_Init();
+..\..\User\main.c(164): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  			if(flow_voltage <= 0.500) {
+..\..\User\main.c(166): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  			} else if(flow_voltage >= 4.500) {
+..\..\User\main.c(172): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  				flow_rate = (flow_voltage - 2.500) * 125.0 + 2.3;  // ??????2.3???????????????
+..\..\User\main.c(182): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  			if(pressure_voltage <= 0.500) {
+..\..\User\main.c(184): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  			} else if(pressure_voltage >= 4.500) {
+..\..\User\main.c(189): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  				pressure = (pressure_voltage - 2.5) * 50.0;  // ?????? = 200/4 = 50
+..\..\User\main.c(218): warning:  #550-D: variable "time_diff_us"  was set but never used
+  			uint32_t time_diff_us;
+..\..\User\main.c(74): warning:  #177-D: variable "dis_buf"  was declared but never referenced
+  	  uint8_t dis_buf[40];
+..\..\User\main.c(78): warning:  #177-D: variable "data"  was declared but never referenced
+        uint8_t data[8]={0x04,0x01,0x01, 0x00,0x00,0x00,0x00};
+..\..\User\main.c(79): warning:  #177-D: variable "can_id"  was declared but never referenced
+        uint32_t can_id = 0x01;
+..\..\User\main.c(80): warning:  #177-D: variable "res"  was declared but never referenced
+        uint8_t res;
+..\..\User\main.c(81): warning:  #177-D: variable "canbuf"  was declared but never referenced
+        uint8_t canbuf[8];
+..\..\User\main.c(82): warning:  #177-D: variable "p"  was declared but never referenced
+  	  uint32_t p = 0;
+..\..\User\main.c(98): warning:  #177-D: variable "A"  was declared but never referenced
+      float A;
+..\..\User\main.c(99): warning:  #177-D: variable "B"  was declared but never referenced
+      float B; 	  
+..\..\User\main.c(237): warning:  #177-D: variable "counter"  was declared but never referenced
+      static uint32_t counter = 0;
+..\..\User\main.c: 18 warnings, 0 errors
+linking...
+Program Size: Code=68016 RO-data=1564 RW-data=436 ZI-data=732228  
+FromELF: creating hex file...
+"..\..\Output\atk_f407.axf" - 0 Error(s), 18 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F4xx_DFP.2.16.0.pack
+                Keil.STM32F4xx_DFP.2.16.0
+                STMicroelectronics STM32F4 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  E:\keil\Keil\STM32F4xx_DFP\2.16.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include
+
+<h2>Collection of Component Files used:</h2>
+Build Time Elapsed:  00:00:03
+</pre>
+</body>
+</html>
